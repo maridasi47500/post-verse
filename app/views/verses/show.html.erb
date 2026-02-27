@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @verse %>
+
+<div>
+  <%= link_to "Edit this verse", edit_verse_path(@verse) %> |
+  <%= link_to "Back to verses", verses_path %>
+
+  <%= button_to "Destroy this verse", @verse, method: :delete %>
+</div>

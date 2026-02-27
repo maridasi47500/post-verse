@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Verses" %>
+
+<h1>Verses</h1>
+
+<div id="verses">
+  <% @verses.each do |verse| %>
+    <%= render verse %>
+    <p>
+      <%= link_to "Show this verse", verse %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New verse", new_verse_path %>

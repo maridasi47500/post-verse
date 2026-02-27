@@ -1,0 +1,24 @@
+<div id="<%= dom_id verse %>">
+  <p>
+    <strong>Title:</strong>
+    <%= verse.title %>
+  </p>
+
+  <p>
+    <strong>Description:</strong>
+    <%= verse.description %>
+  </p>
+<p>
+<%= @post.content %>
+
+<% if @post.verse %>
+<p>🌐 Vous explorez le Verse #<%= @post.verse.id %>: "<%= @post.verse.title %>"</p>
+
+<p><%= @post.verse.description %></p>
+
+<p>🔍🔗  Similarité estimée : <%= @post.similarity_score %></p>
+<p>🔍 Post lié : “Le temps est-il circulaire ?” — Posté il y a 2 jours 🎭 Thème suggéré : Métaphysique</p>
+<% end %> 
+</p>
+
+</div>

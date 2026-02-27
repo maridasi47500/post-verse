@@ -1,0 +1,12 @@
+<% content_for :title, "Editing verse" %>
+
+<h1>Editing verse</h1>
+
+<%= render "form", verse: @verse %>
+
+<br>
+
+<div>
+  <%= link_to "Show this verse", @verse %> |
+  <%= link_to "Back to verses", verses_path %>
+</div>
